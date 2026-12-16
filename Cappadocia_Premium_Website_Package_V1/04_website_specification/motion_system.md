@@ -1,0 +1,2 @@
+# Motion system
+Native CSS transitions first: button 160ms, state change 280ms, scene entrance 650ms; ease cubic-bezier(.22,1,.36,1). GSAP only for scoped hero depth if needed; use gsap.context with cleanup and matchMedia reduced motion; cancel RAF on hidden/unmount. No global document scroll interception, no animation on every section, no autoplay sound, no scroll-jacking. Prefer transform/opacity; no layout shift. Reduced motion removes pointer/scroll motion but preserves state changes, focus and CTA. No continuous WebGL loop; choose 2.5D by default.

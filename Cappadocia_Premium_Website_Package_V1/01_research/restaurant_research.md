@@ -1,0 +1,9 @@
+# Cappadocia — evidence brief
+Checked 2026-12-16. Source IDs resolve in source_registry.csv.
+- VERIFIED: Turkish grill, public-facing Cappadocia identity, location at Mārstaļu iela 12, Riga Old Town; linked Instagram, Linktree and site (S01/02/05).
+- VERIFIED historical alias: Urfa Turkish Cafe appears on listings and the photographed outdoor board; both names used for September 2026 event (S03/06/08). Legal entity, renaming date, founder and chef identity not established.
+- Official gallery shows a two-level room with staircase, woven pendants, warm wood live-edge tables, spindle chairs, brown diamond-quilted banquettes, cream walls, small hexagonal mirrors and painted exposed ceiling beams. A framed balloon landscape is a minor actual detail, not a basis for a tourism theme. S01 pictures show grilled plate, spices and baklava/ice cream. Exact menu photo match requires approval.
+- The photographed board (S08) shows soup, salads, sides, appetizers, chicken/lamb kebabs, fish/vegetarian, mixed platters, desserts and beverages. Historical only. No official current item-level prices, ingredients or allergens verified. Never import similarly named UK restaurants.
+- INFERRED: casual intimate shared-table dining, tourists, local residents and groups; not fine dining. S06 documents one past group dinner (not current service, price or capacity). Do not imply private events always available.
+- OWNER CONFIRMATION: two phone numbers, inconsistent schedule, halal status, accessibility (conflicting directory claims), email, legal details, brand marks, current menu, booking and delivery. Keep disputed data out of active CTAs.
+- No confirmed Cappadocia Wolt/Bolt listing or direct Facebook account obtained. Instagram content unavailable, linked account is verified as a link only. No independent business registry match established.

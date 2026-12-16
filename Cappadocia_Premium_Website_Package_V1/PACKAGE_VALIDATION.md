@@ -1,0 +1,2 @@
+# Package validation
+JSON parsing: PASS. Locale key parity: PASS. Menu IDs unique: PASS. Manifest file paths: PASS. Nonempty files: PASS. Python retrieval helper syntax: PASS (network behavior NOT TESTED). SVG XML parse: PASS (render not inspected). Website build, visual QA and browser tests: NOT RUN; website not implemented. Restaurant image downloads: FAILED (DNS/download unavailable). No fabricated image files.

@@ -1,0 +1,2 @@
+# Audiences (hypotheses)
+Old Town tourist: 30–90 seconds to see cuisine, address, menu and route; English/Russian/Turkish as appropriate. Riga local: repeat visit, exact prices/hours once verified, Latvian default. Turkish-speaking guest: recognizable dish names, Turkish UI, no tourist clichés. Family/group: select party size and dishes, export shortlist, no forced account. Owner: recognizes interior immediately and sees editable menu workflow; wants truthful demo and manageable maintenance. Validate with owner and 3–5 usability sessions.

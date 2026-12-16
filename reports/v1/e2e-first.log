@@ -1,0 +1,3777 @@
+
+> cappadocia-private-concept@1.0.0 test:e2e
+> playwright test
+
+
+Running 11 tests using 1 worker
+
+(node:25417) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 tests/site.spec.js:22:27 › routes and viewport matrix lv (1.8s)
+(node:25426) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   2 tests/site.spec.js:22:27 › routes and viewport matrix en (1.5s)
+(node:25466) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   3 tests/site.spec.js:22:27 › routes and viewport matrix ru (1.5s)
+(node:25478) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   4 tests/site.spec.js:22:27 › routes and viewport matrix tr (1.4s)
+(node:25484) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   5 tests/site.spec.js:59:1 › root and route persistence, corruption recovery and browser history (5.3s)
+(node:25498) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   6 tests/site.spec.js:76:1 › combined filter, empty, reset, keyboard focus, duplicate add, persistence and export (832ms)
+  ✓   7 tests/site.spec.js:130:1 › planner bounds, positions, collision and overflow list (1.5s)
+  ✘   8 tests/site.spec.js:157:1 › mobile navigation, touch, room, keyboard, reduced motion and offline fallback (5.3s)
+(node:25528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   9 tests/site.spec.js:186:2 › phone tapping › guest sketch and shortlist on touch (301ms)
+(node:25533) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  10 tests/site.spec.js:205:1 › reservation validation and local summary without transmission or storage (834ms)
+  ✘  11 tests/site.spec.js:231:1 › axe checks critical screens and dialog (2.6s)
+
+
+  1) tests/site.spec.js:22:27 › routes and viewport matrix lv ──────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 426
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "height": 720,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +       "<select aria-label=\"Valoda\"><option value=\"lv\" lang=\"lv\">Lat",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantĒdienkarteMūsu telpasPar mumsPlāno galduLVLatviešuEnglishРусскийTürkçeApmeklējiet mūs",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [],
+    +     "width": 720,
+    +   },
+    + ]
+
+      55 |  }
+      56 |  writeFileSync('reports/matrix-'+lang+'.json',JSON.stringify(records,null,2))
+    > 57 |  expect(records.filter(r=>r.scroll||r.small.length||r.overflow.length)).toEqual([])
+         |                                                                         ^
+      58 | })
+      59 | test('root and route persistence, corruption recovery and browser history',async({page})=>{
+      60 |  await page.goto('/')
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:57:73
+
+    Error Context: test-results/site-routes-and-viewport-matrix-lv/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-routes-and-viewport-matrix-lv/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-routes-and-viewport-matrix-lv/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/site.spec.js:22:27 › routes and viewport matrix en ──────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -    1
+    + Received  + 1010
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "height": 720,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/en/menu\" data-discover=\"true\">",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/en/menu\" data-discover=\"true\">",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/en/menu\" data-discover=\"true\">",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/en/menu\" data-discover=\"true\">",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<select aria-label=\"Language\"><option value=\"lv\" lang=\"lv\">L",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenuOur spaceOur storyPlan your tableENLatviešuEnglishРусскийTürkçeVisit us",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/en/menu\" data-discover=\"true\">Menu</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    + ]
+
+      55 |  }
+      56 |  writeFileSync('reports/matrix-'+lang+'.json',JSON.stringify(records,null,2))
+    > 57 |  expect(records.filter(r=>r.scroll||r.small.length||r.overflow.length)).toEqual([])
+         |                                                                         ^
+      58 | })
+      59 | test('root and route persistence, corruption recovery and browser history',async({page})=>{
+      60 |  await page.goto('/')
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:57:73
+
+    Error Context: test-results/site-routes-and-viewport-matrix-en/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-routes-and-viewport-matrix-en/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-routes-and-viewport-matrix-en/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/site.spec.js:22:27 › routes and viewport matrix ru ──────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -    1
+    + Received  + 1018
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "height": 720,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/ru/menu\" data-discover=\"true\">",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a aria-current=\"page\" href=\"/ru/story\" data-discover=\"true\"",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/ru/story\" data-discover=\"true\"",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/ru/story\" data-discover=\"true\"",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/ru/story\" data-discover=\"true\"",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<select aria-label=\"Язык\"><option value=\"lv\" lang=\"lv\">Latvi",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/menu\" data-discover=\"true\">Меню</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantМенюИнтерьерО насСоберите столRULatviešuEnglishРусскийTürkçeКак нас найти",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/ru/story\" data-discover=\"true\">О нас</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    + ]
+
+      55 |  }
+      56 |  writeFileSync('reports/matrix-'+lang+'.json',JSON.stringify(records,null,2))
+    > 57 |  expect(records.filter(r=>r.scroll||r.small.length||r.overflow.length)).toEqual([])
+         |                                                                         ^
+      58 | })
+      59 | test('root and route persistence, corruption recovery and browser history',async({page})=>{
+      60 |  await page.goto('/')
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:57:73
+
+    Error Context: test-results/site-routes-and-viewport-matrix-ru/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-routes-and-viewport-matrix-ru/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-routes-and-viewport-matrix-ru/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/site.spec.js:22:27 › routes and viewport matrix tr ──────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -    1
+    + Received  + 1010
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "height": 720,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "home",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "home",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/tr/menu\" data-discover=\"true\">",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/tr/menu\" data-discover=\"true\">",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/tr/menu\" data-discover=\"true\">",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a aria-current=\"page\" href=\"/tr/menu\" data-discover=\"true\">",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "menu",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "menu",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "room",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "room",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "table",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "table",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "story",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "story",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "visit",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "visit",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "reservation",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "reservation",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    +   Object {
+    +     "height": 720,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<select aria-label=\"Dil\"><option value=\"lv\" lang=\"lv\">Latvie",
+    +     ],
+    +     "width": 320,
+    +   },
+    +   Object {
+    +     "height": 812,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 375,
+    +   },
+    +   Object {
+    +     "height": 844,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 390,
+    +   },
+    +   Object {
+    +     "height": 932,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 430,
+    +   },
+    +   Object {
+    +     "height": 1024,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 768,
+    +   },
+    +   Object {
+    +     "height": 768,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1024,
+    +   },
+    +   Object {
+    +     "height": 800,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1280,
+    +   },
+    +   Object {
+    +     "height": 900,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1440,
+    +   },
+    +   Object {
+    +     "height": 1080,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 1920,
+    +   },
+    +   Object {
+    +     "height": 390,
+    +     "key": "404",
+    +     "overflow": Array [],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 844,
+    +   },
+    +   Object {
+    +     "height": 450,
+    +     "key": "404",
+    +     "overflow": Array [
+    +       "DIV CappadociaGrill RestaurantMenüMekânımızHakkımızdaSofranı planlaTRLatviešuEnglishРусскийTürkçeBizi ziyaret edin",
+    +     ],
+    +     "scroll": 0,
+    +     "small": Array [
+    +       "<a href=\"/tr/menu\" data-discover=\"true\">Menü</a>",
+    +     ],
+    +     "width": 720,
+    +   },
+    + ]
+
+      55 |  }
+      56 |  writeFileSync('reports/matrix-'+lang+'.json',JSON.stringify(records,null,2))
+    > 57 |  expect(records.filter(r=>r.scroll||r.small.length||r.overflow.length)).toEqual([])
+         |                                                                         ^
+      58 | })
+      59 | test('root and route persistence, corruption recovery and browser history',async({page})=>{
+      60 |  await page.goto('/')
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:57:73
+
+    Error Context: test-results/site-routes-and-viewport-matrix-tr/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-routes-and-viewport-matrix-tr/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-routes-and-viewport-matrix-tr/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) tests/site.spec.js:59:1 › root and route persistence, corruption recovery and browser history ─
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected: "http://127.0.0.1:4186/tr/menu"
+    Received: "http://127.0.0.1:4186/tr/"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="tr">…</html>
+           - unexpected value "http://127.0.0.1:4186/tr/"
+
+
+      62 |  await page.locator('.invitation .primary').click()
+      63 |  await page.locator('header select').selectOption('tr')
+    > 64 |  await expect(page).toHaveURL('/tr/menu')
+         |                     ^
+      65 |  await page.goBack()
+      66 |  await expect(page).toHaveURL('/lv/menu')
+      67 |  await page.goForward()
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:64:21
+
+    Error Context: test-results/site-root-and-route-persis-1068f-ecovery-and-browser-history/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-root-and-route-persis-1068f-ecovery-and-browser-history/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-root-and-route-persis-1068f-ecovery-and-browser-history/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) tests/site.spec.js:157:1 › mobile navigation, touch, room, keyboard, reduced motion and offline fallback 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('.landmarks button').first()
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" locator('.landmarks button').first() with timeout 5000ms
+      - waiting for locator('.landmarks button').first()
+        14 × locator resolved to <button aria-pressed="false">…</button>
+           - unexpected value "false"
+
+
+      174 |  for(const b of await page.locator('.landmarks button').all()){
+      175 |  await b.focus();await page.keyboard.press('Space')
+    > 176 |  await expect(b).toHaveAttribute('aria-pressed','true')
+          |                  ^
+      177 |  facts.add(await page.locator('.annotation').innerText())
+      178 |  }
+      179 |  expect(facts.size).toBe(6)
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:176:18
+
+    Error Context: test-results/site-mobile-navigation-tou-398b4-motion-and-offline-fallback/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-mobile-navigation-tou-398b4-motion-and-offline-fallback/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-mobile-navigation-tou-398b4-motion-and-offline-fallback/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) tests/site.spec.js:186:2 › phone tapping › guest sketch and shortlist on touch ────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.guests output')
+    Expected substring: "3"
+    Error: strict mode violation: locator('.guests output') resolved to 2 elements:
+        1) <output>Viesi · 3</output> aka getByRole('figure', { name: 'Ilustratīvs galda plāns — ne faktiskās porcijas vai sēdvietas. Noņemt viesi' }).getByRole('status')
+        2) <output>Viesi · 3</output> aka locator('#selection').getByText('Viesi ·')
+
+    Call log:
+      - Expect "toContainText" locator('.guests output') with timeout 5000ms
+      - waiting for locator('.guests output')
+
+
+      190 |  await shot(page,'guests-three')
+      191 |  await page.locator('.sketch a').tap()
+    > 192 |  await expect(page.locator('.guests output')).toContainText('3')
+          |                                               ^
+      193 |  await page.locator('.shortlist .inline').tap()
+      194 |  await page.locator('.dish .add').first().tap()
+      195 |  await page.locator('.tray').tap()
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:192:47
+
+    Error Context: test-results/site-phone-tapping-guest-sketch-and-shortlist-on-touch/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-phone-tapping-guest-sketch-and-shortlist-on-touch/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-phone-tapping-guest-sketch-and-shortlist-on-touch/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) tests/site.spec.js:231:1 › axe checks critical screens and dialog ─────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 26
+
+    - Array []
+    + Array [
+    +   Array [
+    +     "color-contrast",
+    +     Array [
+    +       Array [
+    +         Array [
+    +           ".annotation > p",
+    +         ],
+    +         "Fix any of the following:
+    +   Element has insufficient color contrast of 3.32 (foreground color: #907d70, background color: #f5ebdd, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +       ],
+    +     ],
+    +   ],
+    +   Array [
+    +     "color-contrast",
+    +     Array [
+    +       Array [
+    +         Array [
+    +           ".annotation > p",
+    +         ],
+    +         "Fix any of the following:
+    +   Element has insufficient color contrast of 1.61 (foreground color: #c7baac, background color: #f5ebdd, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +       ],
+    +     ],
+    +   ],
+    + ]
+
+      244 |  }
+      245 |  writeFileSync('reports/axe.json',JSON.stringify(findings,null,2))
+    > 246 |  expect(Object.values(findings).flatMap(f=>f.issues)).toEqual([])
+          |                                                       ^
+      247 | })
+      248 |
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:246:55
+
+    Error Context: test-results/site-axe-checks-critical-screens-and-dialog/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-axe-checks-critical-screens-and-dialog/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-axe-checks-critical-screens-and-dialog/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8 failed
+    tests/site.spec.js:22:27 › routes and viewport matrix lv ───────────────────────────────────────
+    tests/site.spec.js:22:27 › routes and viewport matrix en ───────────────────────────────────────
+    tests/site.spec.js:22:27 › routes and viewport matrix ru ───────────────────────────────────────
+    tests/site.spec.js:22:27 › routes and viewport matrix tr ───────────────────────────────────────
+    tests/site.spec.js:59:1 › root and route persistence, corruption recovery and browser history ──
+    tests/site.spec.js:157:1 › mobile navigation, touch, room, keyboard, reduced motion and offline fallback 
+    tests/site.spec.js:186:2 › phone tapping › guest sketch and shortlist on touch ─────────────────
+    tests/site.spec.js:231:1 › axe checks critical screens and dialog ──────────────────────────────
+  3 passed (26.5s)

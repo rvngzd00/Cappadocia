@@ -1,0 +1,13 @@
+darwin 27.2.0 Apple M4 v22.23.2
+{"tag":"lv-mobile-1","performance":96,"accessibility":100,"largest-contentful-paint":2411.9835,"cumulative-layout-shift":0.0008167432421986149,"total-blocking-time":0}
+{"tag":"lv-mobile-2","performance":96,"accessibility":100,"largest-contentful-paint":2417.5641000000005,"cumulative-layout-shift":0.0008167432421986149,"total-blocking-time":0}
+{"tag":"lv-mobile-3","performance":96,"accessibility":100,"largest-contentful-paint":2403.6698000000006,"cumulative-layout-shift":0.0008167432421986149,"total-blocking-time":0}
+{"tag":"lv-desktop-1","performance":100,"accessibility":100,"largest-contentful-paint":482.6992,"cumulative-layout-shift":0.0005648975118658455,"total-blocking-time":0}
+{"tag":"lv-desktop-2","performance":100,"accessibility":100,"largest-contentful-paint":483.6749,"cumulative-layout-shift":0.0005648975118658455,"total-blocking-time":0}
+{"tag":"lv-desktop-3","performance":100,"accessibility":100,"largest-contentful-paint":482.17780000000005,"cumulative-layout-shift":0.0005648975118658455,"total-blocking-time":0}
+{"tag":"entable-mobile-1","performance":97,"accessibility":100,"largest-contentful-paint":2253.7689,"cumulative-layout-shift":0.001830147019373801,"total-blocking-time":0}
+{"tag":"entable-mobile-2","performance":97,"accessibility":100,"largest-contentful-paint":2253.7413,"cumulative-layout-shift":0.001830147019373801,"total-blocking-time":0}
+{"tag":"entable-mobile-3","performance":97,"accessibility":100,"largest-contentful-paint":2254.0601,"cumulative-layout-shift":0.001830147019373801,"total-blocking-time":0}
+{"tag":"entable-desktop-1","performance":100,"accessibility":100,"largest-contentful-paint":442.7287,"cumulative-layout-shift":0.0003035685133005211,"total-blocking-time":0}
+{"tag":"entable-desktop-2","performance":100,"accessibility":100,"largest-contentful-paint":485.727,"cumulative-layout-shift":0.0003035685133005211,"total-blocking-time":0}
+{"tag":"entable-desktop-3","performance":100,"accessibility":100,"largest-contentful-paint":442.5022,"cumulative-layout-shift":0.0003035685133005211,"total-blocking-time":0}

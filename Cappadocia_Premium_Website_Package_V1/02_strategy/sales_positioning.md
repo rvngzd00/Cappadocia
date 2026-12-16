@@ -1,0 +1,2 @@
+# Positioning
+“Your real restaurant, presented as a memorable digital visit.” Lead with their own room and grill, not technical jargon. Show a multilingual switch and family shortlist in person. Demonstrate the old title/hours ambiguity neutrally and verify the live site first. Separate redesign, content approval, photography, production integrations and recurring service. No exclusivity or official endorsement claim. Owner can decline without pressure.

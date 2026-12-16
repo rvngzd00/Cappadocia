@@ -1,0 +1,297 @@
+{
+  "project": "Cappadocia_Premium_Website_Package_V1",
+  "created": "2026-12-16",
+  "packageStatus": "PARTIAL",
+  "scope": "Research + specification + content drafts, not an implemented website",
+  "components": {
+    "research": "PARTIAL",
+    "strategy": "COMPLETE",
+    "creative_direction": "COMPLETE",
+    "schematic_layout": "COMPLETE",
+    "photorealistic_mockup": "MISSING",
+    "website_specification": "COMPLETE",
+    "current_menu": "VERIFICATION_REQUIRED",
+    "historical_menu_candidates": "PARTIAL",
+    "four_locale_drafts": "VERIFICATION_REQUIRED",
+    "asset_registry": "PARTIAL",
+    "restaurant_image_files": "MISSING",
+    "official_logo_file": "MISSING",
+    "technical_plan": "COMPLETE",
+    "qa_plan": "COMPLETE",
+    "executed_website_tests": "MISSING",
+    "sales_drafts": "COMPLETE",
+    "master_prompt": "COMPLETE"
+  },
+  "metrics": {
+    "inspected_asset_sources": 7,
+    "downloaded_restaurant_images": 0,
+    "public_approved_images": 0,
+    "historical_menu_candidates": 27,
+    "locales": 4,
+    "translation_keys_per_locale": 111,
+    "competitor_and_reference_entries": 15,
+    "files": 65
+  },
+  "files": [
+    {
+      "path": "01_research/competitor_analysis.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "01_research/customer_insights.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "01_research/existing_website_audit.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "01_research/research_limitations.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "01_research/restaurant_research.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "01_research/source_registry.csv",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "01_research/verified_business_data.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "02_strategy/audience_personas.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "02_strategy/business_strategy.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "02_strategy/conversion_strategy.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "02_strategy/sales_positioning.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/art_direction.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/creative_concepts.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/design_system.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/design_tokens.json",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/final_creative_direction.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/mockups/hero-layout.svg",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "03_creative_direction/moodboard/README.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "04_website_specification/desktop_layouts.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/homepage_detailed_spec.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/information_architecture.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/interaction_specification.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/mobile_layouts.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/motion_system.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/page_by_page_spec.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "04_website_specification/sitemap.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "05_content/content_registry.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "05_content/menu.json",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "05_content/restaurant.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "05_content/translations/en.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "05_content/translations/lv.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "05_content/translations/ru.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "05_content/translations/tr.json",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "06_assets/asset_manifest.json",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "06_assets/asset_sources.csv",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "06_assets/asset_usage_rights.csv",
+      "status": "VERIFICATION_REQUIRED"
+    },
+    {
+      "path": "06_assets/fetch_assets.py",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "06_assets/generation_prompts.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "06_assets/missing_assets.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "07_technical/architecture.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "07_technical/cms_strategy.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "07_technical/component_map.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "07_technical/dependency_strategy.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "07_technical/implementation_plan.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "07_technical/performance_strategy.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "07_technical/technical_requirements.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "08_quality_assurance/acceptance_criteria.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "08_quality_assurance/anti_generic_checklist.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "08_quality_assurance/functional_test_plan.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "08_quality_assurance/performance_test_plan.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "08_quality_assurance/release_blockers.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "08_quality_assurance/responsive_test_matrix.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "08_quality_assurance/visual_qa_plan.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/before_after_comparison.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/demo_presentation.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/outreach_en.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/outreach_lv.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/outreach_tr.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/pricing_options.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "09_sales/proposal_strategy.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "AGENTS.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "MASTER_CODEX_PROMPT.md",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "README.md",
+      "status": "PARTIAL"
+    },
+    {
+      "path": "PROJECT_MANIFEST.json",
+      "status": "COMPLETE"
+    },
+    {
+      "path": "PACKAGE_VALIDATION.md",
+      "status": "COMPLETE"
+    }
+  ]
+}

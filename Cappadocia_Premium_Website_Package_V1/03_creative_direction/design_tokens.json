@@ -1,0 +1,65 @@
+{
+  "colors": {
+    "paper": "#F5EBDD",
+    "cream": "#FFF9F0",
+    "ink": "#30231D",
+    "muted": "#6B5548",
+    "oak": "#B78A55",
+    "terracotta": "#963E29",
+    "olive": "#535A40",
+    "line": "#D8C5AD",
+    "cocoa": "#412B22",
+    "white": "#FFFFFF"
+  },
+  "font": {
+    "heading": "Noto Serif, Georgia, serif",
+    "body": "Noto Sans, Arial, sans-serif",
+    "headingWeight": [
+      500,
+      600
+    ],
+    "bodyWeight": [
+      400,
+      500,
+      600
+    ]
+  },
+  "size": {
+    "h1": "clamp(2.5rem,5.6vw,5.5rem)",
+    "h2": "clamp(2rem,4vw,3.8rem)",
+    "body": "1rem",
+    "small": "0.875rem"
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "grid": {
+    "desktop": 12,
+    "tablet": 8,
+    "mobile": 4,
+    "maxWidth": 1440,
+    "gutter": "clamp(16px,4vw,72px)"
+  },
+  "motion": {
+    "quick": 160,
+    "normal": 280,
+    "scene": 650,
+    "ease": "cubic-bezier(.22,1,.36,1)",
+    "maxHeroOffsetPx": 12
+  },
+  "radius": {
+    "button": 4,
+    "panel": 8
+  },
+  "shadow": "0 16px 40px rgba(48,35,29,.16)",
+  "minTapPx": 44
+}

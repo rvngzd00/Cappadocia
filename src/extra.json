@@ -1,0 +1,74 @@
+{
+  "hero.line": ["Galds", "A table", "Стол", "Eski Riga’da"],
+  "hero.accent": ["Vecrīgā", "in Old Riga", "в Старой Риге", "bir sofra"],
+  "hero.copy": [
+    "Turku grila ēdieni pie koka galdiem, zem pītiem gaismekļiem un apgleznotām griestu sijām.",
+    "Turkish grill at wooden tables, under woven lights and hand-painted beams.",
+    "Турецкий гриль за деревянными столами под плетёными светильниками и расписными балками.",
+    "Hasır lambalar ve boyalı kirişlerin altında, ahşap masalarda Türk ızgarası."
+  ],
+  "pitch": [
+    "Vizuālā prezentācija bloķēta. Nepieciešama atļauja fotogrāfiju izmantošanai.",
+    "Visual pitch blocked pending photo permissions.",
+    "Визуальная презентация заблокирована до получения разрешения на фотографии.",
+    "Fotoğraf izinleri bekleniyor. Görsel sunum engellendi."
+  ],
+  "private": ["Privāts priekšskatījums", "Private preview", "Частный просмотр", "Özel önizleme"],
+  "seats": ["Viesu skaits", "Party size", "Число гостей", "Kişi sayısı"],
+  "more": ["Pievienot viesi", "Add a guest", "Добавить гостя", "Misafir ekle"],
+  "less": ["Noņemt viesi", "Remove a guest", "Убрать гостя", "Misafir çıkar"],
+  "scheme": ["Galda skice", "Table sketch", "Схема стола", "Sofra çizimi"],
+  "previous": ["Agrākā ēdienkarte", "Earlier menu", "Прежнее меню", "Önceki menü"],
+  "filter": ["Kategorijas", "Categories", "Категории", "Kategoriler"],
+  "overflow": ["Pārējie ēdieni", "More dishes", "Остальные блюда", "Diğer yemekler"],
+  "room.upperText": [
+    "Augšstāvā izvietoti vēl vairāki galdi.",
+    "The dining area continues upstairs.",
+    "На верхнем этаже зал продолжается.",
+    "Yemek alanı üst katta devam ediyor."
+  ],
+  "room.stairsText": [
+    "Kāpnes savieno abus ēdamzāles stāvus.",
+    "A staircase joins the two levels of the dining room.",
+    "Лестница соединяет два уровня обеденного зала.",
+    "Merdiven yemek salonunun iki katını birbirine bağlıyor."
+  ],
+  "story.detail": [
+    "Gaišajās sienās pamanīsiet mazus sešstūrainus spoguļus. Zem tiem tumšā dīvāna apšuvumā atkārtojas rombu raksts. Pie dabiskām koka galdu malām piebīdīti krēsli ar slaidiem atzveltnes spraišļiem.",
+    "Look for the small hexagonal mirrors on the cream walls. A second pattern runs through the room in the diamond quilting of the brown banquette. Spindle chairs sit beside tables that still follow the natural edge of the wood.",
+    "На кремовых стенах висят небольшие шестиугольные зеркала. Ещё один узор образует стёжка ромбами на коричневой обивке дивана. У столов с естественным краем дерева стоят стулья с тонкими перекладинами.",
+    "Krem rengi duvarlarda küçük altıgen aynalar asılı. Kahverengi sedirin kapitone döşemesinde baklava desenleri var. İnce çıtalı sandalyeler doğal kenarlı ahşap masaların yanında sıralanıyor."
+  ],
+  "story.grill": [
+    "Agrākajā ielas ēdienkartē līdzās Urfas un Adanas kebabiem bija arī kebabu izlase diviem vai četriem. Desertu sadaļā minēta baklava un künefe.",
+    "An earlier menu board on Mārstaļu iela listed Urfa and Adana kebabs alongside mixed platters for two or four. Baklava and künefe appeared under desserts.",
+    "На старой уличной доске меню рядом с кебабами Урфа и Адана указано ассорти на двоих или четверых. В разделе десертов — пахлава и кюнефе.",
+    "Mārstaļu iela’daki eski menü panosunda Urfa ve Adana kebaplarının yanında iki ve dört kişilik karışık kebaplar yer alıyordu. Tatlılar arasında baklava ve künefe vardı."
+  ],
+  "invalid": [
+    "Pārbaudiet ievadītos datus",
+    "Check the following fields",
+    "Проверьте поля",
+    "Şu alanları kontrol edin"
+  ],
+  "limits": [
+    "Plānotāja ierobežojums ir 12 viesi un 12 porcijas no katra ēdiena.",
+    "Plan for up to 12 guests and 12 portions of each dish.",
+    "В планировщике можно выбрать до 12 гостей и до 12 порций каждого блюда.",
+    "Planlayıcıda en fazla 12 kişi ve her yemekten 12 porsiyon seçilebilir."
+  ],
+  "local": [
+    "Šis saraksts saglabājas tikai šajā ierīcē.",
+    "This list stays on this device.",
+    "Список хранится только на этом устройстве.",
+    "Liste yalnızca bu cihazda saklanır."
+  ],
+  "storage": [
+    "Sarakstu nevar saglabāt šajā ierīcē.",
+    "This device could not save the list.",
+    "Не удалось сохранить список на устройстве.",
+    "Liste bu cihazda kaydedilemedi."
+  ],
+  "room.index": ["Telpas detaļas", "Room details", "Детали зала", "Mekân detayları"],
+  "moreMenu": ["Visa izlase", "Browse all dishes", "Все блюда", "Tüm yemeklere göz at"]
+}

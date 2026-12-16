@@ -1,0 +1,125 @@
+
+> cappadocia-private-concept@1.0.0 test:e2e
+> playwright test
+
+
+Running 15 tests using 1 worker
+
+(node:32818) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/site.spec.js:53:3 › routes and viewport matrix lv (2.4s)
+  ✓   2 tests/site.spec.js:53:3 › routes and viewport matrix en (1.9s)
+  ✓   3 tests/site.spec.js:53:3 › routes and viewport matrix ru (2.1s)
+  ✓   4 tests/site.spec.js:53:3 › routes and viewport matrix tr (2.0s)
+  ✓   5 tests/site.spec.js:114:1 › root and route persistence, corruption recovery and browser history (312ms)
+  ✓   6 tests/site.spec.js:132:1 › combined filter, empty, reset, keyboard focus, duplicate add, persistence and export (976ms)
+  ✓   7 tests/site.spec.js:191:1 › planner bounds, positions, collision and overflow list (1.7s)
+  ✓   8 tests/site.spec.js:230:1 › mobile navigation, touch, room, keyboard, reduced motion and offline fallback (489ms)
+  ✓   9 tests/site.spec.js:269:3 › phone tapping › guest count and shortlist on touch (1.5s)
+  ✓  10 tests/site.spec.js:289:1 › reservation validation and local summary without transmission or storage (912ms)
+  ✘  11 tests/site.spec.js:316:1 › axe checks critical screens and dialog (3.3s)
+(node:32906) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  12 tests/site.spec.js:342:1 › mobile menu, dialog controls, clipboard denial and performance sample (904ms)
+  ✓  13 tests/site.spec.js:380:1 › full journey and wide captures (1.4s)
+  ✓  14 tests/site.spec.js:401:1 › picker dialog goes back to current selection and preserves scroll target (457ms)
+  ✓  15 tests/site.spec.js:409:1 › photo chapters, depth, details, zoom and localized filtered landing (1.2s)
+
+
+  1) tests/site.spec.js:316:1 › axe checks critical screens and dialog ─────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 66
+
+    - Array []
+    + Array [
+    +   Array [
+    +     "label-content-name-mismatch",
+    +     Array [
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Staircase\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Woven lighting\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Upper level\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +     ],
+    +   ],
+    +   Array [
+    +     "label-content-name-mismatch",
+    +     Array [
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Staircase\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Woven lighting\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Upper level\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +     ],
+    +   ],
+    +   Array [
+    +     "label-content-name-mismatch",
+    +     Array [
+    +       Array [
+    +         Array [
+    +           "button[aria-label=\"Add to table · Lentil soup\"]",
+    +         ],
+    +         "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +       ],
+    +     ],
+    +   ],
+    + ]
+
+      338 |   }
+      339 |   writeFileSync('reports/axe.json', JSON.stringify(findings, null, 2))
+    > 340 |   expect(Object.values(findings).flatMap((f) => f.issues)).toEqual([])
+          |                                                            ^
+      341 | })
+      342 | test('mobile menu, dialog controls, clipboard denial and performance sample', async ({ page }) => {
+      343 |   await page.setViewportSize({ width: 390, height: 844 })
+        at /Users/rvngzd00/Desktop/Cappadocia/tests/site.spec.js:340:60
+
+    Error Context: test-results/site-axe-checks-critical-screens-and-dialog/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-axe-checks-critical-screens-and-dialog/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-axe-checks-critical-screens-and-dialog/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/site.spec.js:316:1 › axe checks critical screens and dialog ──────────────────────────────
+  14 passed (23.3s)

@@ -1,0 +1,738 @@
+{
+  "source": "S08 historical outdoor board; selection of legible items, not complete current menu",
+  "asOf": "2026-12-16",
+  "currency": "EUR",
+  "currentPricesVerified": false,
+  "menuApproved": false,
+  "items": [
+    {
+      "id": "mercimek",
+      "category": "soup",
+      "names": {
+        "tr": "Mercimek çorbası",
+        "en": "Lentil soup",
+        "lv": "Lēcu zupa",
+        "ru": "Чечевичный суп"
+      },
+      "descriptions": {
+        "tr": "Mercimek çorbası",
+        "en": "Lentil soup",
+        "lv": "Lēcu zupa",
+        "ru": "Чечевичный суп"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "coban",
+      "category": "salad",
+      "names": {
+        "tr": "Çoban salatası",
+        "en": "Shepherd’s salad",
+        "lv": "Ganu salāti",
+        "ru": "Пастуший салат"
+      },
+      "descriptions": {
+        "tr": "Çoban salatası",
+        "en": "Shepherd’s salad",
+        "lv": "Ganu salāti",
+        "ru": "Пастуший салат"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "bahar",
+      "category": "salad",
+      "names": {
+        "tr": "Bahar salatası",
+        "en": "Spring salad",
+        "lv": "Pavasara salāti",
+        "ru": "Весенний салат"
+      },
+      "descriptions": {
+        "tr": "Bahar salatası",
+        "en": "Spring salad",
+        "lv": "Pavasara salāti",
+        "ru": "Весенний салат"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "mevsim",
+      "category": "salad",
+      "names": {
+        "tr": "Mevsim salatası",
+        "en": "Seasonal salad",
+        "lv": "Sezonas salāti",
+        "ru": "Сезонный салат"
+      },
+      "descriptions": {
+        "tr": "Mevsim salatası",
+        "en": "Seasonal salad",
+        "lv": "Sezonas salāti",
+        "ru": "Сезонный салат"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "bulgur",
+      "category": "side",
+      "names": {
+        "tr": "Bulgur",
+        "en": "Bulgur",
+        "lv": "Bulgurs",
+        "ru": "Булгур"
+      },
+      "descriptions": {
+        "tr": "Bulgur",
+        "en": "Bulgur",
+        "lv": "Bulgurs",
+        "ru": "Булгур"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "fries",
+      "category": "side",
+      "names": {
+        "tr": "Patates kızartması",
+        "en": "French fries",
+        "lv": "Frī kartupeļi",
+        "ru": "Картофель фри"
+      },
+      "descriptions": {
+        "tr": "Patates kızartması",
+        "en": "French fries",
+        "lv": "Frī kartupeļi",
+        "ru": "Картофель фри"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "humus",
+      "category": "starter",
+      "names": {
+        "tr": "Humus",
+        "en": "Hummus",
+        "lv": "Humoss",
+        "ru": "Хумус"
+      },
+      "descriptions": {
+        "tr": "Humus",
+        "en": "Hummus",
+        "lv": "Humoss",
+        "ru": "Хумус"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "cacik",
+      "category": "starter",
+      "names": {
+        "tr": "Cacık",
+        "en": "Cacık",
+        "lv": "Džadžiks",
+        "ru": "Джаджык"
+      },
+      "descriptions": {
+        "tr": "Cacık",
+        "en": "Cacık",
+        "lv": "Džadžiks",
+        "ru": "Джаджык"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "alinazik",
+      "category": "starter",
+      "names": {
+        "tr": "Alinazik",
+        "en": "Alinazik",
+        "lv": "Alinazik",
+        "ru": "Алиназик"
+      },
+      "descriptions": {
+        "tr": "Alinazik",
+        "en": "Alinazik",
+        "lv": "Alinazik",
+        "ru": "Алиназик"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "tavuk-sis",
+      "category": "grill",
+      "names": {
+        "tr": "Tavuk şiş",
+        "en": "Chicken shish kebab",
+        "lv": "Vistas šašliks",
+        "ru": "Куриный шашлык"
+      },
+      "descriptions": {
+        "tr": "Tavuk şiş",
+        "en": "Chicken shish kebab",
+        "lv": "Vistas šašliks",
+        "ru": "Куриный шашлык"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "tavuk-kanat",
+      "category": "grill",
+      "names": {
+        "tr": "Tavuk kanat",
+        "en": "Chicken wings",
+        "lv": "Vistas spārniņi",
+        "ru": "Куриные крылышки"
+      },
+      "descriptions": {
+        "tr": "Tavuk kanat",
+        "en": "Chicken wings",
+        "lv": "Vistas spārniņi",
+        "ru": "Куриные крылышки"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "urfa",
+      "category": "grill",
+      "names": {
+        "tr": "Urfa kebabı",
+        "en": "Urfa kebab",
+        "lv": "Urfas kebabs",
+        "ru": "Урфа-кебаб"
+      },
+      "descriptions": {
+        "tr": "Urfa kebabı",
+        "en": "Urfa kebab",
+        "lv": "Urfas kebabs",
+        "ru": "Урфа-кебаб"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "adana",
+      "category": "grill",
+      "names": {
+        "tr": "Adana kebabı",
+        "en": "Adana kebab",
+        "lv": "Adanas kebabs",
+        "ru": "Адана-кебаб"
+      },
+      "descriptions": {
+        "tr": "Adana kebabı",
+        "en": "Adana kebab",
+        "lv": "Adanas kebabs",
+        "ru": "Адана-кебаб"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "kusbasi",
+      "category": "grill",
+      "names": {
+        "tr": "Kuşbaşı kebabı",
+        "en": "Kuşbaşı kebab",
+        "lv": "Kuşbaşı kebabs",
+        "ru": "Кебаб кушбаши"
+      },
+      "descriptions": {
+        "tr": "Kuşbaşı kebabı",
+        "en": "Kuşbaşı kebab",
+        "lv": "Kuşbaşı kebabs",
+        "ru": "Кебаб кушбаши"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "ciger",
+      "category": "grill",
+      "names": {
+        "tr": "Ciğer kebabı",
+        "en": "Liver kebab",
+        "lv": "Aknu kebabs",
+        "ru": "Кебаб из печени"
+      },
+      "descriptions": {
+        "tr": "Ciğer kebabı",
+        "en": "Liver kebab",
+        "lv": "Aknu kebabs",
+        "ru": "Кебаб из печени"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "patlican",
+      "category": "grill",
+      "names": {
+        "tr": "Patlıcan kebabı",
+        "en": "Aubergine kebab",
+        "lv": "Baklažānu kebabs",
+        "ru": "Кебаб с баклажанами"
+      },
+      "descriptions": {
+        "tr": "Patlıcan kebabı",
+        "en": "Aubergine kebab",
+        "lv": "Baklažānu kebabs",
+        "ru": "Кебаб с баклажанами"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "pirzola",
+      "category": "grill",
+      "names": {
+        "tr": "Pirzola kebabı",
+        "en": "Lamb chops",
+        "lv": "Jēra karbonāde",
+        "ru": "Бараньи отбивные"
+      },
+      "descriptions": {
+        "tr": "Pirzola kebabı",
+        "en": "Lamb chops",
+        "lv": "Jēra karbonāde",
+        "ru": "Бараньи отбивные"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "balik",
+      "category": "fish",
+      "names": {
+        "tr": "Izgara balık",
+        "en": "Grilled fish",
+        "lv": "Grilēta zivs",
+        "ru": "Рыба на гриле"
+      },
+      "descriptions": {
+        "tr": "Izgara balık",
+        "en": "Grilled fish",
+        "lv": "Grilēta zivs",
+        "ru": "Рыба на гриле"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "vegetable",
+      "category": "fish",
+      "names": {
+        "tr": "Sebzeli kebap",
+        "en": "Vegetable kebab",
+        "lv": "Dārzeņu kebabs",
+        "ru": "Овощной кебаб"
+      },
+      "descriptions": {
+        "tr": "Sebzeli kebap",
+        "en": "Vegetable kebab",
+        "lv": "Dārzeņu kebabs",
+        "ru": "Овощной кебаб"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "platter2",
+      "category": "share",
+      "names": {
+        "tr": "İki kişilik karışık kebap",
+        "en": "Mixed kebab platter for two",
+        "lv": "Kebabu izlase diviem",
+        "ru": "Ассорти кебабов на двоих"
+      },
+      "descriptions": {
+        "tr": "İki kişilik karışık kebap",
+        "en": "Mixed kebab platter for two",
+        "lv": "Kebabu izlase diviem",
+        "ru": "Ассорти кебабов на двоих"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "platter4",
+      "category": "share",
+      "names": {
+        "tr": "Dört kişilik karışık kebap",
+        "en": "Mixed kebab platter for four",
+        "lv": "Kebabu izlase četriem",
+        "ru": "Ассорти кебабов на четверых"
+      },
+      "descriptions": {
+        "tr": "Dört kişilik karışık kebap",
+        "en": "Mixed kebab platter for four",
+        "lv": "Kebabu izlase četriem",
+        "ru": "Ассорти кебабов на четверых"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "baklava",
+      "category": "dessert",
+      "names": {
+        "tr": "Baklava",
+        "en": "Baklava",
+        "lv": "Baklava",
+        "ru": "Пахлава"
+      },
+      "descriptions": {
+        "tr": "Baklava",
+        "en": "Baklava",
+        "lv": "Baklava",
+        "ru": "Пахлава"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "kunefe",
+      "category": "dessert",
+      "names": {
+        "tr": "Künefe",
+        "en": "Künefe",
+        "lv": "Künefe",
+        "ru": "Кюнефе"
+      },
+      "descriptions": {
+        "tr": "Künefe",
+        "en": "Künefe",
+        "lv": "Künefe",
+        "ru": "Кюнефе"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "ayran",
+      "category": "drink",
+      "names": {
+        "tr": "Ayran",
+        "en": "Ayran",
+        "lv": "Airāns",
+        "ru": "Айран"
+      },
+      "descriptions": {
+        "tr": "Ayran",
+        "en": "Ayran",
+        "lv": "Airāns",
+        "ru": "Айран"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "salgam",
+      "category": "drink",
+      "names": {
+        "tr": "Şalgam",
+        "en": "Şalgam",
+        "lv": "Şalgam",
+        "ru": "Шалгам"
+      },
+      "descriptions": {
+        "tr": "Şalgam",
+        "en": "Şalgam",
+        "lv": "Şalgam",
+        "ru": "Шалгам"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "tea",
+      "category": "drink",
+      "names": {
+        "tr": "Türk çayı",
+        "en": "Turkish tea",
+        "lv": "Turku tēja",
+        "ru": "Турецкий чай"
+      },
+      "descriptions": {
+        "tr": "Türk çayı",
+        "en": "Turkish tea",
+        "lv": "Turku tēja",
+        "ru": "Турецкий чай"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    },
+    {
+      "id": "coffee",
+      "category": "drink",
+      "names": {
+        "tr": "Türk kahvesi",
+        "en": "Turkish coffee",
+        "lv": "Turku kafija",
+        "ru": "Турецкий кофе"
+      },
+      "descriptions": {
+        "tr": "Türk kahvesi",
+        "en": "Turkish coffee",
+        "lv": "Turku kafija",
+        "ru": "Турецкий кофе"
+      },
+      "descriptionStatus": "name-only; ingredients/recipe unverified",
+      "priceEUR": null,
+      "historicalPriceEUR": null,
+      "status": "HISTORICAL_MENU_CANDIDATE",
+      "sourceIds": [
+        "S08"
+      ],
+      "allergens": null,
+      "dietary": null,
+      "available": null,
+      "assetId": null
+    }
+  ]
+}

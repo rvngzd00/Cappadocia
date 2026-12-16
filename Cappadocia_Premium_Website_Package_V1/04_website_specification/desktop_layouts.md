@@ -1,0 +1,2 @@
+# Desktop geometry
+1280–1920: max content width 1440; header inner same width; 12-column grid, 24–32 gap, 64px exterior at 1440. 1024: 8-col grid, 32px exterior, hero 3:5 split; no text over image unless contrast measured. Room explorer image plus annotation panel, table visual and controls two columns. At 1920 preserve centered max-width instead of stretching photos; allow paper background full bleed. Dialog max 640, focus trap, escape. No scroll hijack or horizontal page scrollbar. Use SVG layout as composition guide only.

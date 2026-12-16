@@ -1,0 +1,52 @@
+chromium [ 720, 450, 2, 720 ]
+chromium 720 28 routes, dialog and shortlist
+[]
+webkit [ 390, 844, 1, 390 ]
+webkit 390 28 routes, dialog and shortlist
+webkit [ 1440, 900, 1, 1440 ]
+webkit 1440 28 routes, dialog and shortlist
+[]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+browserType.launch: Failed to launch the browser process.
+Browser logs:
+
+<launching> /Users/rvngzd00/Library/Caches/ms-playwright/firefox-1586/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /var/folders/tl/5bp3lsgj7hdgtkzb1cnhmz500000gn/T/playwright_firefoxdev_profile-oJLLNr -juggler-pipe -silent
+<launched> pid=25915
+[pid=25915][err] *** You are running in headless mode.
+[pid=25915][err] Could not find profile folder.
+[pid=25915] <process did exit: exitCode=1, signal=null>
+[pid=25915] starting temporary directories cleanup
+Call log:
+[2m  - <launching> /Users/rvngzd00/Library/Caches/ms-playwright/firefox-1586/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /var/folders/tl/5bp3lsgj7hdgtkzb1cnhmz500000gn/T/playwright_firefoxdev_profile-oJLLNr -juggler-pipe -silent[22m
+[2m  - <launched> pid=25915[22m
+[2m  - [pid=25915][err] *** You are running in headless mode.[22m
+[2m  - [pid=25915][err] Could not find profile folder.[22m
+[2m  - [pid=25915] <process did exit: exitCode=1, signal=null>[22m
+[2m  - [pid=25915] starting temporary directories cleanup[22m
+[2m  - [pid=25915] <gracefully close start>[22m
+[2m  - [pid=25915] <kill>[22m
+[2m  - [pid=25915] <skipped force kill spawnedProcess.killed=false processClosed=true>[22m
+[2m  - [pid=25915] finished temporary directories cleanup[22m
+[2m  - [pid=25915] <gracefully close end>[22m
+
+    at /Users/rvngzd00/Desktop/Cappadocia/scripts/browsers.js:15:211 {
+  log: [
+    '  - <launching> /Users/rvngzd00/Library/Caches/ms-playwright/firefox-1586/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /var/folders/tl/5bp3lsgj7hdgtkzb1cnhmz500000gn/T/playwright_firefoxdev_profile-oJLLNr -juggler-pipe -silent',
+    '  - <launched> pid=25915',
+    '  - [pid=25915][err] *** You are running in headless mode.',
+    '  - [pid=25915][err] Could not find profile folder.',
+    '  - [pid=25915] <process did exit: exitCode=1, signal=null>',
+    '  - [pid=25915] starting temporary directories cleanup',
+    '  - [pid=25915] <gracefully close start>',
+    '  - [pid=25915] <kill>',
+    '  - [pid=25915] <skipped force kill spawnedProcess.killed=false processClosed=true>',
+    '  - [pid=25915] finished temporary directories cleanup',
+    '  - [pid=25915] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+
+Node.js v22.23.2
