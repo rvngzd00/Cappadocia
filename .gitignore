@@ -1,5 +1,11 @@
-node_modules
-dist
-test-results
+node_modules/
+dist/
 .DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+.vercel/
+coverage/
 *.local

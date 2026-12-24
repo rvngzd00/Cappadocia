@@ -1,2 +1,0 @@
-# Routes
-/{lv,en,ru,tr}/ (home), /menu, /table, /room, /story, /visit, /reservation (all prefixed by locale). Root redirects to /lv/ or valid saved locale. Unknown paths show localized 404 and home link. No event, catering, delivery or private dining pages until confirmed. Header: menu, room, table, visit; story in footer and home. Preserve path on locale switch. Private demo noindex and access control; public canonical/hreflang only after approval.

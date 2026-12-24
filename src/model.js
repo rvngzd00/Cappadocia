@@ -1,4 +1,4 @@
-import menu from '../Cappadocia_Premium_Website_Package_V1/05_content/menu.json' with { type: 'json' }
+import menu from '../content/menu.json' with { type: 'json' }
 export const locales = ['lv', 'en', 'ru', 'tr']
 export const pages = ['home', 'menu', 'room', 'table', 'story', 'visit', 'reservation']
 export const categories = [...new Set(menu.items.map((d) => d.category))]

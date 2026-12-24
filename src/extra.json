@@ -1,6 +1,16 @@
 {
-  "hero.line": ["Galds", "A table", "Стол", "Eski Riga’da"],
-  "hero.accent": ["Vecrīgā", "in Old Riga", "в Старой Риге", "bir sofra"],
+  "hero.line": [
+    "Galds",
+    "A table",
+    "Стол",
+    "Eski Riga’da"
+  ],
+  "hero.accent": [
+    "Vecrīgā",
+    "in Old Riga",
+    "в Старой Риге",
+    "bir sofra"
+  ],
   "hero.copy": [
     "Turku grila ēdieni pie koka galdiem, zem pītiem gaismekļiem un apgleznotām griestu sijām.",
     "Turkish grill at wooden tables, under woven lights and hand-painted beams.",
@@ -13,14 +23,48 @@
     "Визуальная презентация заблокирована до получения разрешения на фотографии.",
     "Fotoğraf izinleri bekleniyor. Görsel sunum engellendi."
   ],
-  "private": ["Privāts priekšskatījums", "Private preview", "Частный просмотр", "Özel önizleme"],
-  "seats": ["Viesu skaits", "Party size", "Число гостей", "Kişi sayısı"],
-  "more": ["Pievienot viesi", "Add a guest", "Добавить гостя", "Misafir ekle"],
-  "less": ["Noņemt viesi", "Remove a guest", "Убрать гостя", "Misafir çıkar"],
-  "scheme": ["Galda skice", "Table sketch", "Схема стола", "Sofra çizimi"],
-  "previous": ["Agrākā ēdienkarte", "Earlier menu", "Прежнее меню", "Önceki menü"],
-  "filter": ["Kategorijas", "Categories", "Категории", "Kategoriler"],
-  "overflow": ["Pārējie ēdieni", "More dishes", "Остальные блюда", "Diğer yemekler"],
+  "seats": [
+    "Viesu skaits",
+    "Party size",
+    "Число гостей",
+    "Kişi sayısı"
+  ],
+  "more": [
+    "Pievienot viesi",
+    "Add a guest",
+    "Добавить гостя",
+    "Misafir ekle"
+  ],
+  "less": [
+    "Noņemt viesi",
+    "Remove a guest",
+    "Убрать гостя",
+    "Misafir çıkar"
+  ],
+  "scheme": [
+    "Galda skice",
+    "Table sketch",
+    "Схема стола",
+    "Sofra çizimi"
+  ],
+  "previous": [
+    "Agrākā ēdienkarte",
+    "Earlier menu",
+    "Прежнее меню",
+    "Önceki menü"
+  ],
+  "filter": [
+    "Kategorijas",
+    "Categories",
+    "Категории",
+    "Kategoriler"
+  ],
+  "overflow": [
+    "Pārējie ēdieni",
+    "More dishes",
+    "Остальные блюда",
+    "Diğer yemekler"
+  ],
   "room.upperText": [
     "Augšstāvā izvietoti vēl vairāki galdi.",
     "The dining area continues upstairs.",
@@ -69,6 +113,16 @@
     "Не удалось сохранить список на устройстве.",
     "Liste bu cihazda kaydedilemedi."
   ],
-  "room.index": ["Telpas detaļas", "Room details", "Детали зала", "Mekân detayları"],
-  "moreMenu": ["Visa izlase", "Browse all dishes", "Все блюда", "Tüm yemeklere göz at"]
+  "room.index": [
+    "Telpas detaļas",
+    "Room details",
+    "Детали зала",
+    "Mekân detayları"
+  ],
+  "moreMenu": [
+    "Visa izlase",
+    "Browse all dishes",
+    "Все блюда",
+    "Tüm yemeklere göz at"
+  ]
 }

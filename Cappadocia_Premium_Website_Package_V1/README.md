@@ -1,9 +1,0 @@
-# Cappadocia premium development package V1
-Research and implementation specification, not a built website. Created 2026-12-16. Private speculative demo only.
-1. Unzip into your Codex project root; keep package directory and all relative paths.
-2. Start a Codex session in project folder. If Astra Web Studio is actually installed, invoke it; otherwise continue with contract. Paste MASTER_CODEX_PROMPT.md (or tell Codex to read it in full).
-3. Read AGENTS.md, check manifest and source evidence. Seven visually inspected sources are registered, but zero restaurant image files downloaded in this environment. Obtain permission and originals. Network-enabled fetch: `python -m pip install Pillow` then `python 06_assets/fetch_assets.py --permission-confirmed --ids room-wide room-table grill-plate spices dessert` from package directory, ONLY if permission obtained for those images. Add `--public-approved` only with written commercial use license for every selected asset. Do not fetch restricted media or publish without authorization. If no permission, keep text-only development mode and block visual owner-pitch readiness.
-4. Implement all routes and interactions; use supplied historical menu candidates and four-locale dictionary, extend keys in parallel. Never claim current prices or booking. Follow QA gates.
-5. Review actual browser screenshots before owner presentation; get business and language approvals before public launch.
-
-Folders: 01 research; 02 strategy; 03 creative and schematic SVG; 04 exact experience spec; 05 data and locale drafts; 06 asset provenance and retrieval helper; 07 implementation architecture; 08 QA; 09 sales. Empty asset directories intentionally omitted until actual files exist. Actual photos, logo, finished mockup, current full menu, live audit and application are NOT included. PROJECT_MANIFEST.json records file-level status and component blockers.

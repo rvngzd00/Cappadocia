@@ -144,9 +144,8 @@ function Footer() {
         </div>
         <div className="fine">
           <Go page="visit">{street}</Go>
-          <span>{t('common.demo')}</span>
+          <strong className="site-signature">CRAFTED BY RVNGZD®</strong>
           <a href="https://www.cappadociarestaurant.info/">{t('footer.credit')} ↗</a>
-          <span>{t('footer.art')}</span>
         </div>
       </div>
     </footer>

@@ -5,52 +5,162 @@
     "Не удалось загрузить фото. Выберите одну из шести деталей зала.",
     "Fotoğraf yüklenemedi. Mekânı keşfetmek için aşağıdan bir ayrıntı seçin."
   ],
-  "pair": ["Ieteikums maltītei ·", "Pairing idea ·", "Попробуйте вместе ·", "Yanına önerimiz ·"],
-  "nav.room": ["Interjers", "Inside", "Интерьер", "Mekân"],
-  "nav.story": ["Par mums", "Our story", "О нас", "Hikâyemiz"],
-  "nav.visit": ["Kontakti", "Visit us", "Контакты", "İletişim"],
-  "nav.table": ["Mans galds", "My table", "Мой стол", "Sofram"],
-  "nav.reservation": ["Plānot vizīti", "Plan a visit", "План визита", "Ziyaret planla"],
-  "hero.line": ["Turku grils", "Turkish grill", "Турецкий гриль", "Türk ızgarası"],
-  "hero.accent": ["Vecrīgā", "in Old Riga", "в Старой Риге", "Eski Riga’da"],
+  "pair": [
+    "Ieteikums maltītei ·",
+    "Pairing idea ·",
+    "Попробуйте вместе ·",
+    "Yanına önerimiz ·"
+  ],
+  "nav.room": [
+    "Interjers",
+    "Inside",
+    "Интерьер",
+    "Mekân"
+  ],
+  "nav.story": [
+    "Par mums",
+    "Our story",
+    "О нас",
+    "Hikâyemiz"
+  ],
+  "nav.visit": [
+    "Kontakti",
+    "Visit us",
+    "Контакты",
+    "İletişim"
+  ],
+  "nav.table": [
+    "Mans galds",
+    "My table",
+    "Мой стол",
+    "Sofram"
+  ],
+  "nav.reservation": [
+    "Plānot vizīti",
+    "Plan a visit",
+    "План визита",
+    "Ziyaret planla"
+  ],
+  "hero.line": [
+    "Turku grils",
+    "Turkish grill",
+    "Турецкий гриль",
+    "Türk ızgarası"
+  ],
+  "hero.accent": [
+    "Vecrīgā",
+    "in Old Riga",
+    "в Старой Риге",
+    "Eski Riga’da"
+  ],
   "hero.copy": [
     "No grila līdz galdam zem apgleznotām sijām. Aicinām dalīties maltītē pašā Vecrīgas sirdī.",
     "Kebabs from the grill, plates to share and a table beneath the painted beams of Mārstaļu iela.",
     "Кебабы с гриля и блюда на компанию под расписными балками зала на улице Mārstaļu.",
     "Mārstaļu iela’nın boyalı kirişleri altında ızgaradan gelen kebaplar ve paylaşmalık tabaklarla dolu bir sofra."
   ],
-  "hero.menu": ["Skatīt ēdienkarti", "Explore menu", "Смотреть меню", "Menüyü keşfet"],
-  "hero.feast": ["Saklāt galdu", "Build your feast", "Собрать стол", "Sofranı kur"],
-  "hero.scroll": ["Iepazīt restorānu", "Explore Cappadocia", "О ресторане", "Cappadocia’yı keşfet"],
-  "hero.views": ["Restorāna skati", "Restaurant views", "Виды ресторана", "Restorandan kareler"],
-  "scene.grill": ["No grila", "From the grill", "С гриля", "Izgaradan"],
-  "scene.room": ["Mūsu zāle", "The dining room", "Наш зал", "Yemek salonu"],
-  "scene.dessert": ["Salds noslēgums", "A sweet finish", "На десерт", "Tatlı bir final"],
-  "room.line": ["Zem pītām", "Under woven", "Под плетёными", "Hasır lambaların"],
-  "room.accent": ["lampām", "lights", "лампами", "altında"],
+  "hero.menu": [
+    "Skatīt ēdienkarti",
+    "Explore menu",
+    "Смотреть меню",
+    "Menüyü keşfet"
+  ],
+  "hero.feast": [
+    "Saklāt galdu",
+    "Build your feast",
+    "Собрать стол",
+    "Sofranı kur"
+  ],
+  "hero.scroll": [
+    "Iepazīt restorānu",
+    "Explore Cappadocia",
+    "О ресторане",
+    "Cappadocia’yı keşfet"
+  ],
+  "hero.views": [
+    "Restorāna skati",
+    "Restaurant views",
+    "Виды ресторана",
+    "Restorandan kareler"
+  ],
+  "scene.grill": [
+    "No grila",
+    "From the grill",
+    "С гриля",
+    "Izgaradan"
+  ],
+  "scene.room": [
+    "Mūsu zāle",
+    "The dining room",
+    "Наш зал",
+    "Yemek salonu"
+  ],
+  "scene.dessert": [
+    "Salds noslēgums",
+    "A sweet finish",
+    "На десерт",
+    "Tatlı bir final"
+  ],
+  "room.line": [
+    "Zem pītām",
+    "Under woven",
+    "Под плетёными",
+    "Hasır lambaların"
+  ],
+  "room.accent": [
+    "lampām",
+    "lights",
+    "лампами",
+    "altında"
+  ],
   "room.copy": [
     "Kāpnes ved augšstāvā, tuvāk krāsotajām sijām. Aplūkojiet zāli no abiem stāviem.",
     "Follow the stairs up to the painted beams, then take a closer look at the long wooden table.",
     "Поднимитесь по лестнице к расписным балкам и рассмотрите длинный деревянный стол вблизи.",
     "Boyalı kirişlere doğru merdivenleri çıkın, uzun ahşap masaya yakından bakın."
   ],
-  "sweet.line": ["Baklava", "Baklava", "Пахлава", "Baklava"],
-  "sweet.accent": ["un tēja", "& tea", "и чай", "ve çay"],
+  "sweet.line": [
+    "Baklava",
+    "Baklava",
+    "Пахлава",
+    "Baklava"
+  ],
+  "sweet.accent": [
+    "un tēja",
+    "& tea",
+    "и чай",
+    "ve çay"
+  ],
   "sweet.copy": [
     "Kraukšķīgas mīklas kārtas, vēss saldējums un turku tēja kopīgās maltītes noslēgumā.",
     "Crisp layers of pastry, a scoop of ice cream and another round of Turkish tea for the table.",
     "Хрустящие слои теста, шарик мороженого и ещё по стакану турецкого чая.",
     "Çıtır yufka katları, bir top dondurma ve sofraya bir tur daha Türk çayı."
   ],
-  "sweet.cta": ["Skatīt desertus", "Browse desserts", "Смотреть десерты", "Tatlılara göz at"],
+  "sweet.cta": [
+    "Skatīt desertus",
+    "Browse desserts",
+    "Смотреть десерты",
+    "Tatlılara göz at"
+  ],
   "intro.label": [
     "Cappadocia · Vecrīga",
     "Cappadocia · Old Riga",
     "Cappadocia · Старая Рига",
     "Cappadocia · Eski Riga"
   ],
-  "intro.title": ["Viena maltīte,", "One meal,", "Один ужин,", "Bir sofra,"],
-  "intro.second": ["viss galds kopā", "shared plates", "общий стол", "paylaşılan tatlar"],
+  "intro.title": [
+    "Viena maltīte,",
+    "One meal,",
+    "Один ужин,",
+    "Bir sofra,"
+  ],
+  "intro.second": [
+    "viss galds kopā",
+    "shared plates",
+    "общий стол",
+    "paylaşılan tatlar"
+  ],
   "intro.body": [
     "Mārstaļu ielā 12 turku virtuve satiekas ar Vecrīgu. Sāciet ar humosu vai salātiem. Tad izvēlieties, ko likt galda vidū — Urfas kebabu, Adanas kebabu vai izlasi visiem.",
     "At number 12 on Mārstaļu iela, the Turkish grill meets Old Riga. Start with hummus or a salad. For the middle of the table, compare Urfa and Adana kebabs or look through the mixed platters.",
@@ -69,9 +179,24 @@
     "Два этажа, шесть деталей. Выберите отметку на фотографии, чтобы осмотреть зал.",
     "İki kat, altı detay. Mekânı keşfetmek için fotoğraftaki bir noktayı seçin."
   ],
-  "room.wide": ["Abi stāvi", "Both levels", "Оба этажа", "İki kat"],
-  "room.table": ["Pie galda", "At the table", "За столом", "Masada"],
-  "room.zoom": ["Palielināt attēlu", "Enlarge photo", "Увеличить фотографию", "Fotoğrafı büyüt"],
+  "room.wide": [
+    "Abi stāvi",
+    "Both levels",
+    "Оба этажа",
+    "İki kat"
+  ],
+  "room.table": [
+    "Pie galda",
+    "At the table",
+    "За столом",
+    "Masada"
+  ],
+  "room.zoom": [
+    "Palielināt attēlu",
+    "Enlarge photo",
+    "Увеличить фотографию",
+    "Fotoğrafı büyüt"
+  ],
   "room.upperText": [
     "Virs kāpnēm aiz koka margām redzami augšstāva galdi.",
     "Above the staircase, a wooden railing traces the curve of the upper dining area.",
@@ -108,7 +233,12 @@
     "Из Анатолии в Старую Ригу",
     "Anadolu’dan Eski Riga’ya"
   ],
-  "story.end": ["Vēl vienu tēju?", "One more tea?", "Ещё по чашке чая?", "Bir çay daha?"],
+  "story.end": [
+    "Vēl vienu tēju?",
+    "One more tea?",
+    "Ещё по чашке чая?",
+    "Bir çay daha?"
+  ],
   "photo.spices": [
     "Garšvielas uz rakstaina auduma",
     "Spices on woven cloth",
@@ -133,23 +263,42 @@
     "Выберите первое блюдо",
     "İlk yemeğinizi seçin"
   ],
-  "table.selected": ["Jūsu izvēle", "Your selection", "Ваш выбор", "Seçiminiz"],
-  "table.suggest": ["Iedvesmai", "Start with a selection", "Вариант для начала", "Başlangıç önerisi"],
-  "table.preview": ["Apskatīt galdu", "View your table", "Посмотреть стол", "Sofrayı gör"],
-  "table.choose": ["Pievienot ēdienus", "Choose dishes", "Выбрать блюда", "Yemekleri seç"],
+  "table.selected": [
+    "Jūsu izvēle",
+    "Your selection",
+    "Ваш выбор",
+    "Seçiminiz"
+  ],
+  "table.suggest": [
+    "Iedvesmai",
+    "Start with a selection",
+    "Вариант для начала",
+    "Başlangıç önerisi"
+  ],
+  "table.preview": [
+    "Apskatīt galdu",
+    "View your table",
+    "Посмотреть стол",
+    "Sofrayı gör"
+  ],
+  "table.choose": [
+    "Pievienot ēdienus",
+    "Choose dishes",
+    "Выбрать блюда",
+    "Yemekleri seç"
+  ],
   "table.diagram": [
     "Galda skice ar ilustratīviem ēdienu attēliem. Porcijas var atšķirties.",
     "Illustrated table plan. Actual dishes and portions may differ.",
     "Схема стола с иллюстрациями. Вид блюд и порции могут отличаться.",
     "Temsili sofra görseli. Yemekler ve porsiyonlar farklı olabilir."
   ],
-  "illustration": [
-    "Ēdienu attēli ir ilustratīvi.",
-    "Dish illustrations are for guidance.",
-    "Изображения блюд иллюстративны.",
-    "Yemek görselleri temsilidir."
+  "menu.title": [
+    "Ēdienkarte",
+    "The menu",
+    "Меню",
+    "Menü"
   ],
-  "menu.title": ["Ēdienkarte", "The menu", "Меню", "Menü"],
   "menu.notice": [
     "Izlase no agrākas ēdienkartes. Aktuālo piedāvājumu un cenas precizējiet restorānā.",
     "From an earlier menu. Please check today’s dishes and prices with the restaurant.",
@@ -162,14 +311,24 @@
     "Что поставим на стол?",
     "Sofrada neler var?"
   ],
-  "menu.category": ["Izvēlēties kategoriju", "Choose category", "Выбрать категорию", "Kategori seç"],
+  "menu.category": [
+    "Izvēlēties kategoriju",
+    "Choose category",
+    "Выбрать категорию",
+    "Kategori seç"
+  ],
   "menu.searchHint": [
     "Nosaukums vai turku vārds",
     "Name or Turkish spelling",
     "Название или турецкое написание",
     "Yemek adı"
   ],
-  "menu.added": ["Pievienots galdam", "Added to your table", "Добавлено на стол", "Sofraya eklendi"],
+  "menu.added": [
+    "Pievienots galdam",
+    "Added to your table",
+    "Добавлено на стол",
+    "Sofraya eklendi"
+  ],
   "visit.phoneSource": [
     "Tālrunis pēc Tripadvisor datiem",
     "Phone listed on Tripadvisor",
@@ -200,16 +359,10 @@
     "Фото · сайт ресторана",
     "Fotoğraflar · restoran sitesi"
   ],
-  "footer.art": [
-    "Ēdienu ilustrācijas veidotas ar MI.",
-    "Menu illustrations created with AI.",
-    "Иллюстрации меню созданы с помощью ИИ.",
-    "Menü görselleri yapay zekâ ile hazırlandı."
-  ],
   "reserve.label": [
-    "Rezervācijas paraugs",
-    "Reservation demo",
-    "Демо бронирования",
-    "Rezervasyon demosu"
+    "Plānot vizīti",
+    "Plan a visit",
+    "Спланировать визит",
+    "Ziyaret planla"
   ]
 }

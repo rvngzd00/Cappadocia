@@ -1,2 +1,0 @@
-# Conversion journey
-Hero → menu or visit (both visible without motion). Menu → category/search → dish detail → add to table → shortlist → copy/print → visit. Room → choose hotspot → location and directions. No forced scroll, email capture, false availability or surprise fees. Demo reservation → validate fields → local summary with explicit no submission. Never show real booking success. Production KPIs: menu task completion, directions clicks, actual confirmed bookings (only after integration); baseline current site first; no growth guarantee.

@@ -1,7 +1,7 @@
 import { plateSources, tableSizes } from './src/plates.js'
 import { defineConfig } from 'vite'
 import { createHash } from 'node:crypto'
-import manifest from './Cappadocia_Premium_Website_Package_V1/06_assets/asset_manifest.json' with { type: 'json' }
+import manifest from './assets/asset_manifest.json' with { type: 'json' }
 import react from '@vitejs/plugin-react'
 import { media } from './scripts/media.js'
 const headers = { 'X-Robots-Tag': 'noindex, nofollow, noarchive', 'X-Frame-Options': 'DENY' }

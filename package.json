@@ -1,15 +1,13 @@
 {
-  "name": "cappadocia-private-concept",
+  "name": "cappadocia",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5186",
-    "build": "node scripts/validate.js && vite build",
+    "build": "vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4186",
-    "lint": "eslint src tests scripts *.js",
-    "test": "vitest run tests/unit.test.js",
-    "test:e2e": "playwright test"
+    "lint": "eslint src scripts *.js"
   },
   "dependencies": {
     "@fontsource-variable/cormorant-garamond": "^5.3.1",

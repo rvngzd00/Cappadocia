@@ -1,2 +1,0 @@
-# Measurement protocol (NOT RUN)
-Production build + local preview. Lighthouse mobile/desktop with documented device/network settings; 3 runs and median LCP/CLS/TBT and scores. INP is field metric, measure interaction latency lab proxy and label it. Test heavy route separately, JS bundle gzip and images sizes, no layout shifts on photo load, reduced motion. Run automated axe on key states; manual tab order, contrast, screen reader spot-check and zoom. Save raw reports. If unavailable, state NOT TESTED and provide exact recovery commands; never invent metrics.

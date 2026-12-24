@@ -2,9 +2,9 @@ import { readFileSync, existsSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { join } from 'node:path'
 import { strict as assert } from 'node:assert'
-const root = 'Cappadocia_Premium_Website_Package_V1'
+const root = '.'
 export function media() {
-  const manifest = JSON.parse(readFileSync(join(root, '06_assets/asset_manifest.json'), 'utf8'))
+  const manifest = JSON.parse(readFileSync(join(root, 'assets/asset_manifest.json'), 'utf8'))
   const out = {}
   for (const a of manifest.assets) {
     if (!['USER_CONFIRMED_PRIVATE_PERMISSION', 'USER_CONFIRMED_PUBLIC_PERMISSION'].includes(a.rights))
@@ -18,7 +18,7 @@ export function media() {
     )
     if (a.category === 'references') continue
     const assetPath = (path) => {
-      assert(/^06_assets\/(interior|food)\/[\w-]+\.webp$/.test(path))
+      assert(/^assets\/(interior|food)\/[\w-]+\.webp$/.test(path))
       const file = join(root, path)
       assert(existsSync(file) && readFileSync(file).toString('ascii', 8, 12) === 'WEBP', file)
       return '/' + file

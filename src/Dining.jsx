@@ -114,7 +114,7 @@ export function Menu({ preview = false, picker = false }) {
         )}
       </div>
       <p className="notice">
-        {t('menu.notice')} {t('illustration')}
+        {t('menu.notice')}
       </p>
       <div className="browse">
         <div className="tools">
@@ -203,7 +203,7 @@ export function Menu({ preview = false, picker = false }) {
             {t('pair')} <strong>{byId.get(pairings[selected.category]).names[lang]}</strong>
           </p>
           <small>
-            {t('menu.notice')} {t('illustration')} {t('menu.allergensUnknown')}
+            {t('menu.notice')} {t('menu.allergensUnknown')}
           </small>
           <div className="actions">
             <Portion dish={selected} full />

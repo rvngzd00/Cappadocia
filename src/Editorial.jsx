@@ -72,7 +72,6 @@ function Arrival() {
             <Icon name="arrow" />
             <span>{t('hero.scroll')}</span>
           </a>
-          {!hero && <span>{t('illustration')}</span>}
           {available.length > 1 && (
             <div className="chapters" role="group" aria-label={t('hero.views')}>
               <span className="chapter-name">
@@ -331,7 +330,6 @@ export function Home() {
                 <Icon name="arrow" />
               </Go>
             </div>
-            <small>{t('illustration')}</small>
           </div>
         </div>
       </section>

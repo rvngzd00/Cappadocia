@@ -1,7 +1,7 @@
 import { createContext, useContext, useRef, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { pathFor } from './model'
-import { address, instagram } from '../Cappadocia_Premium_Website_Package_V1/05_content/restaurant.json'
+import { address, instagram } from '../content/restaurant.json'
 export const street = address.value.split(',').slice(0, 2).join(', ')
 export const maps =
   'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(address.value)

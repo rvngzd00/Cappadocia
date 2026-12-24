@@ -1,2 +1,0 @@
-# Evidence-led moodboard
-Open the seven inspected sources in 06_assets/asset_manifest.json; room-wide and room-table establish material and architectural tone, grill-plate and dessert establish food photography, spices informs textile detail. The schematic hero-layout.svg is an original composition board, not a finished rendered website. No source pixels included because downloading failed. Palette is in design_tokens.json.
